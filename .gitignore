@@ -1,0 +1,32 @@
+**Paste this content:**
+```
+# Trivy reports and logs
+trivy-reports/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# Backup files
+*.bak
+*.backup
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment files (if you create one later)
+.env
+.env.local
